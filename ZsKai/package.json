@@ -21,7 +21,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.115.0",
     "@google/genai": "^2.15.0",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@octokit/auth-action": "^6.0.2",
     "@octokit/rest": "^22.0.1",
     "@qwen-code/qwen-code": "^0.23.3",
@@ -48,7 +48,7 @@
     "socket.io": "^4.8.3",
     "socket.io-client": "^4.8.3",
     "vitest": "^5.0.5",
-    "ws": "^8.23.0",
+    "ws": "^8.23.4",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -57,6 +57,6 @@
     "autoprefixer": "^10.5.4",
     "postcss": "^8.5.26",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.5"
+    "vite": "^8.4.5"
   }
 }
